@@ -2,34 +2,31 @@
 
 ## Project Overview
 
-A Verilog-based 4-bit magnitude comparator designed to compare two 4-bit binary numbers and determine whether one number is greater than, less than, or equal to the other.
-
-## Features
-
-- 4-bit binary comparison
-- Greater-than output
-- Less-than output
-- Equal-to output
-- Verilog HDL implementation
-- Testbench-based verification
+A simple 4-bit magnitude comparator designed using Verilog. The comparator compares two 4-bit binary inputs and determines whether input A is greater than, less than, or equal to input B.
 
 ## Inputs
 
-- A[3:0]
-- B[3:0]
+- A [3:0]
+- B [3:0]
 
 ## Outputs
 
-- A_Greater_B
-- A_Less_B
-- A_Equal_B
+- Greater: A > B
+- Lower: A < B
+- Equal: A = B
+
+## Working
+
+The design uses combinational logic to compare the two 4-bit inputs. Based on the comparison, only one of the three outputs becomes HIGH.
 
 ## Tools Used
 
-- Verilog HDL
+- Verilog 
 - Simulation Tool
 - Testbench
 
-## Verification
+## Files
 
-The comparator was tested using a Verilog testbench with different combinations of 4-bit inputs.
+- `comparator4bit.v` – Main Verilog design
+- `comparator4bit_tb.v` – Testbench
+- `README.md` – Project documentation
