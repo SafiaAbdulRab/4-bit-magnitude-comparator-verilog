@@ -25,8 +25,4 @@ The design uses combinational logic to compare the two 4-bit inputs. Based on th
 - Simulation Tool
 - Testbench
 
-## Files
 
-- `comparator4bit.v` – Main Verilog design
-- `comparator4bit_tb.v` – Testbench
-- `README.md` – Project documentation
